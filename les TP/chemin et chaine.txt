@@ -1,0 +1,3 @@
+chemin et chaine
+un chemin non oriente et une chaine non orienté
+une chaine orienté ne tient pas compte l'orientation des arc
